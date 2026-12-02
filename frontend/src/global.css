@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #f5f7f6;
+}
+
+.adm-nav-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  background: var(--adm-color-background, #fff);
+}
+
+body:has(.adm-nav-bar) {
+  padding-top: 45px;
+}
+
+.page-with-nav {
+  min-height: calc(100vh - 45px);
+  min-height: calc(100dvh - 45px);
+}

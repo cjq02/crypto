@@ -1,0 +1,26 @@
+# dependencies
+node_modules/
+frontend/node_modules/
+
+# build output
+frontend/dist/
+backend/bin/
+backend/crypto-api
+
+# runtime
+logs/
+backend/logs/
+*.log
+
+# env & secrets
+.env
+.env.local
+backend/.env
+backend/.env.local
+frontend/.env
+frontend/.env.local
+
+# editor / system
+.DS_Store
+*.tsbuildinfo
+frontend/tsconfig.tsbuildinfo

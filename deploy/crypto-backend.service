@@ -1,0 +1,14 @@
+[Unit]
+Description=crypto backend
+After=network.target
+
+[Service]
+WorkingDirectory=/var/projects/crypto/backend
+ExecStart=/var/projects/crypto/backend/app
+Restart=always
+RestartSec=2
+Environment=GIN_MODE=release
+EnvironmentFile=/var/projects/crypto/backend/.env
+
+[Install]
+WantedBy=multi-user.target
